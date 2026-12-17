@@ -16,7 +16,7 @@ Every figure is sourced: SEC filings, company-published data (strategy.com), a l
 
 This is not investment advice. It makes no allegation of fraud or wrongdoing.
 
-**Live URL:** https://jonpetersen.github.io/mstr-explainer/ (not deployed yet. This goes live once the repo is public and GitHub Pages is enabled.)
+**Live URL:** https://jonpetersen.github.io/mstr-explainer/
 
 ## Run
 

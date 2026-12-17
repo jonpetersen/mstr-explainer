@@ -59,7 +59,7 @@ Born from `jonpetersen/project-template-web`, adapted 2026-12-16. Decision recor
 
 - Removed the Express server, the systemd units, the `.env.tpl` and secrets scripts, and the Tailscale and SSH deploy. There is no backend.
 - Deploys to GitHub Pages instead (the `hvsweb` precedent).
-- The deploy job is gated on `vars.PAGES_ENABLED == 'true'`. Free-plan Pages needs a public repo, and the repo stays private until Jon approves going public. Tests and build always run.
+- The deploy job is gated on `vars.PAGES_ENABLED == 'true'`. Free-plan Pages needs a public repo. The repo went public on 2026-12-17 with history squashed to one commit (the template's first commit carried fleet scripts); `PAGES_ENABLED` is `true` since then. Tests and build always run.
 - The model is plain JS with JSDoc (`allowJs`), so `node:test` runs it on Node 22 with no transpiler.
 
 ## Modelling decisions and gotchas
