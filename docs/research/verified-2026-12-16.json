@@ -1,0 +1,578 @@
+{
+ "figures": [
+  {
+   "key": "btc_held",
+   "seed": 853500,
+   "verified_value": 853500,
+   "unit": "BTC",
+   "as_of": "2026-12-13",
+   "kind": "filed",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+   "quote": "As of December 13, 2026 ... Aggregate BTC Holdings ... 853,500",
+   "status": "match",
+   "note": "8-K dated Dec 14, 2026 (table cells joined). Holdings are as of Dec 13 (8-K period end), not Dec 14/15. 500 BTC bought Dec 7-13 at $47,590 avg for $23.8M."
+  },
+  {
+   "key": "btc_aggregate_cost",
+   "seed": 64.35,
+   "verified_value": 64.35,
+   "unit": "USD bn",
+   "as_of": "2026-12-13",
+   "kind": "filed",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+   "quote": "Aggregate Purchase Price (in billions) (2) ... $ 64.35",
+   "status": "match",
+   "note": "Footnote (2): 'Aggregate and average purchase prices are inclusive of fees and expenses.' Ledger shows $64,347M."
+  },
+  {
+   "key": "btc_average_cost",
+   "seed": 75392,
+   "verified_value": 75392,
+   "unit": "USD/BTC",
+   "as_of": "2026-12-13",
+   "kind": "filed",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+   "quote": "Average Purchase Price (2) ... $ 75,392",
+   "status": "match",
+   "note": "Ledger footnote: totals row excludes BTC sold (Strategy sold BTC in Jun-Aug 2026)."
+  },
+  {
+   "key": "debt_notional",
+   "seed": 6714,
+   "verified_value": 6714,
+   "unit": "USD m",
+   "as_of": "2026-12-15",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/",
+   "quote": "Debt ($M) $6,714",
+   "status": "match",
+   "note": "Sum of six converts on /credit/risk: 2028 $1,010 + 2030B $2,000 + 2029 $1,500 + 2030A $800 + 2031 $604 + 2032 $800 = $6,714M ('Total Debt | $6,714'). 10-Q: 'approximately $6.75 billion in aggregate principal amount of outstanding indebtedness' at Sep 30, 2026 (10-Q note lists principal: $1.01bn, $1.50bn, $800.0m, $2.00bn, $603.7m, $800.0m = $6,713.7m). API snapshot: \"debt\":\"6,714\"."
+  },
+  {
+   "key": "preferred_notional",
+   "seed": 11601,
+   "verified_value": 11601,
+   "unit": "USD m",
+   "as_of": "2026-12-15",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/credit/risk",
+   "quote": "STRF | $1,284 ... STRC | $6,678 ... STRE | $835 ... STRK | $1,402 ... STRD | $1,402 ... Total Pref | $11,601",
+   "status": "match",
+   "note": "Per-series notional ($M): STRF 1,284; STRC 6,678 (STRC page: 'Notional ($M) $6,677.7'); STRE 835 (EUR-denominated, converted at Friday 12:30pm NY FX per /notes); STRK 1,402; STRD 1,402. Dashboard: 'Pref ($M) $11,601'. Notional is stated amount ($100/share), not liquidation preference; /credit/risk: 'Our Preferred Stocks may have liquidation preferences greater than their Notional values'. For contrast, 10-Q aggregate liquidation preference at Sep 30, 2026: STRF $1,329.8M, STRC $9,096.5M, STRE EUR 879.1M, STRK $1,402.1M, STRD $1,402.4M -> STRC notional fell ~$2.4bn since Sep 30 via repurchases."
+  },
+  {
+   "key": "usd_reserve",
+   "seed": 3682,
+   "verified_value": 3682,
+   "unit": "USD m",
+   "as_of": "2026-12-13",
+   "kind": "filed",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+   "quote": "As of December 13, 2026, the balances of the USD Reserve and USD Cash were $3.68 billion and $847.4 million, respectively.",
+   "status": "match",
+   "note": "Dashboard also shows 'USD Reserve ($M) $3,682'. USD Reserve is earmarked for preferred dividends and debt interest; $15.7M used Dec 7-13 for dividends."
+  },
+  {
+   "key": "usd_cash",
+   "seed": 847,
+   "verified_value": 847.4,
+   "unit": "USD m",
+   "as_of": "2026-12-13",
+   "kind": "filed",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+   "quote": "As of December 13, 2026, the balances of the USD Reserve and USD Cash were $3.68 billion and $847.4 million, respectively.",
+   "status": "match",
+   "note": "Dashboard: 'USD Cash ($M) $847'. USD Assets (Reserve + Cash) = $4,529M (API \"usdAssets\":\"4,529\")."
+  },
+  {
+   "key": "mstr_share_price",
+   "seed": 56.76,
+   "verified_value": 56.76,
+   "unit": "USD",
+   "as_of": "2026-12-15",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/ (page source: server-rendered swrFallback for https://api.strategy.com/btc/mstrKpiData and /btc/bitcoinKpis)",
+   "quote": "\"ufPrice\":56.76,...\"timeStamp\":\"12/15/2026 04:00 PM\"",
+   "status": "match",
+   "note": "Nasdaq regular close (4:00pm ET). Live dashboard at 12:45pm ET Dec 16 showed '$52.78 -$3.98 (-7.02%)', consistent with a $56.76 prior close."
+  },
+  {
+   "key": "mstr_market_cap",
+   "seed": 24965,
+   "verified_value": 24965,
+   "unit": "USD m",
+   "as_of": "2026-12-15",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/ (page source: server-rendered swrFallback for https://api.strategy.com/btc/mstrKpiData and /btc/bitcoinKpis)",
+   "quote": "\"marketCap\":\"24,965\"",
+   "status": "match",
+   "note": "Market cap on basic shares. Same snapshot: \"entVal\":\"38,751\" (Enterprise Value = market cap + debt + pref - USD Assets: 24,965+6,714+11,601-4,529 = 38,751)."
+  },
+  {
+   "key": "basic_shares_outstanding",
+   "seed": 439.8,
+   "verified_value": 439.828,
+   "unit": "million shares",
+   "as_of": "2026-12-13",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/shares",
+   "quote": "Basic Shares Outstanding(2) | ... | 439,828 | 439,828",
+   "status": "match",
+   "note": "Company /shares page column 12/13/2026: Class A 420,188k + Class B 19,640k = 439,828k (includes ATM shares sold but unsettled). Latest FILED count: 10-Q cover 'As of October 25, 2026, the registrant had 402,714,357 and 19,640,250 shares of class A common stock and class B common stock outstanding, respectively.' (= 422,354,607). Cross-check (derived): MSTR ATM shares sold per weekly 8-Ks Oct 26-Dec 13 total 17,416,504 -> 439,771,111 basic, ~57k below company figure (equity awards etc.). Seed derivation cap/price = 24,965/56.76 = 439.8M agrees."
+  },
+  {
+   "key": "diluted_shares",
+   "seed": null,
+   "verified_value": {
+    "ADSO": 469.36,
+    "FDSO": 443.749
+   },
+   "unit": "million shares",
+   "as_of": "2026-12-13",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/shares",
+   "quote": "ADSO(3) / FDSO(4) | ... | 469,360 | 443,749",
+   "status": "match",
+   "note": "ADSO (Assumed Diluted) assumes all converts + STRK convert + options/RSUs; FDSO (Fully Diluted) converts only in-the-money instruments (none at current price) plus options 3,080k and RSU/PSU 841k. mNAV and Net BPS use FDSO. At Sep 30, 2026 (10-Q): basic 421,978k, ADSO 451,577k."
+  },
+  {
+   "key": "annual_interest_plus_pref_dividends",
+   "seed": null,
+   "verified_value": 1300.2,
+   "unit": "USD m per year",
+   "as_of": "2026-12-15",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/ (page source: server-rendered swrFallback for https://api.strategy.com/btc/mstrKpiData and /btc/bitcoinKpis)",
+   "quote": "\"totalAnnualDividends\":1300233386.5",
+   "status": "match",
+   "note": "Dashboard label: 'Annual Int + Div ($M) $1,300'; /notes: 'Our annualized obligation for dividends on our preferred stock and interest on our outstanding indebtedness.' = ~$108.4M/month (derived, includes interest). Coupon interest on the converts is roughly $35M/yr (derived from 10-Q coupons x principal), so preferred dividends alone are roughly $1.27bn/yr (~$105M/month) - derived, not company-stated."
+  },
+  {
+   "key": "pref_dividends_monthly_press",
+   "seed": 112,
+   "verified_value": 112,
+   "unit": "USD m per month",
+   "as_of": "2026-12-03",
+   "kind": "press",
+   "source_url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+   "quote": "Meanwhile, Strategy’s $12.25 billion in preferred stock carries about $1.34 billion in annualized dividends, or roughly $112 million a month on average.",
+   "status": "differs",
+   "note": "Press figure is accurately quoted (CoinDesk, Dec 3, 2026; quote from search excerpt, page not fully scraped). It is stale vs the company's own 15 Dec figure: pref notional now $11,601M (not $12.25bn) and company 'Annual Int + Div' is $1,300M/yr (~$108M/month INCLUDING interest). Use the company figure."
+  },
+  {
+   "key": "strc_price",
+   "seed": 92,
+   "verified_value": 92.43,
+   "unit": "USD",
+   "as_of": "2026-12-15",
+   "kind": "derived",
+   "source_url": "https://www.strategy.com/strc",
+   "quote": "STRC Price $90.47 -$1.96 (-2.12%)",
+   "status": "match",
+   "note": "Derived: 12:45pm ET Dec 16 price $90.47 minus a change of -$1.96 'since prior market close (4:00pm ET)' -> $92.43 close on Dec 15. Stated amount $100 (10-Q: 'Stated Amount | $ 100.00'). STRC dividend rate held at 12.00% for January 2027 (8-K Dec 16, 2026). Company target range $99-$100 (10-Q)."
+  },
+  {
+   "key": "strc_buyback_last_week",
+   "seed": {
+    "shares": 3341810,
+    "usd_m": 307.2
+   },
+   "verified_value": {
+    "shares": 3341810,
+    "usd_m": 307.2,
+    "implied_avg_price": 91.93
+   },
+   "unit": "shares / USD m",
+   "as_of": "2026-12-13",
+   "kind": "filed",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+   "quote": "STRC Stock (2) | | | 3,341,810 | | $ | 307.2",
+   "status": "match",
+   "note": "Period Dec 7-13, 2026. Footnote: 'The STRC Stock repurchases were funded using net proceeds from MSTR Stock sales.' and ATM footnote (5): '$307.2 million in net proceeds from MSTR Stock sales were used to fund repurchases of STRC Stock'. Funded by selling 5,548,373 MSTR shares ($364.9M net). Board raised digital credit repurchase authorization from $4.0bn to $5.0bn; $1.29bn remained. Implied avg price $91.93 is derived (307.2M/3,341,810)."
+  },
+  {
+   "key": "saylor_class_b",
+   "seed": {
+    "shares": 19616680,
+    "votes_per_share": 10,
+    "voting_power_pct": 32.8
+   },
+   "verified_value": {
+    "shares": 19616680,
+    "votes_per_share": 10,
+    "voting_power_pct": 32.8
+   },
+   "unit": "shares / %",
+   "as_of": "2026-09-30",
+   "kind": "filed",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+   "quote": "holders of class A common stock have one vote per share while holders of class B common stock have ten votes per share. As of September 30, 2026, there were 19,640,250 shares of class B common stock outstanding, which accounted for approximately 32.8% of the total voting power of our outstanding common stock. As of September 30, 2026, Mr. Saylor, our Chairman of the Board of Directors and Executive Chairman, beneficially owned 19,616,680 shares of class B common stock, or 32.8% of the total voting power.",
+   "status": "match",
+   "note": "Voting share falls as Class A is issued: with ~420.2M Class A at Dec 13, Saylor's Class B would be ~31.8% of votes (derived: 196.17M/(420.19M+196.40M)); no filed figure for December. The 2026 DEF 14A (accn 0001193125-26-186895, earlier record date) showed 37.6% - not checked in full."
+  },
+  {
+   "key": "mnav_nov_2024",
+   "seed": 3.89,
+   "verified_value": 3.89,
+   "unit": "x",
+   "as_of": "2024-11-20",
+   "kind": "press",
+   "source_url": "https://www.ccn.com/education/crypto/strategy-stock-mnav-premium-explained/",
+   "quote": "The NAV premium, which reflects how much investors pay above the value of the underlying Bitcoin per share, reached a peak of 3.89x on November 20, 2024.",
+   "status": "unverified",
+   "note": "Press-only figure, widely repeated (Yahoo Finance, ainvest, TradingView) but not found in any company filing or on strategy.com. It was computed under the OLD mNAV definition (EV / Bitcoin NAV), which the company says is NOT comparable to the post-July 23, 2026 mNAV. Do not plot it on the same axis as today's 1.01x without saying so."
+  },
+  {
+   "key": "mnav_now",
+   "seed": 1.0,
+   "verified_value": 1.0102,
+   "unit": "x",
+   "as_of": "2026-12-15",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/ (page source: server-rendered swrFallback for https://api.strategy.com/btc/mstrKpiData and /btc/bitcoinKpis)",
+   "quote": "\"mNav\":1.0102",
+   "status": "match",
+   "note": "Company API snapshot paired with MSTR 4:00pm ET close $56.76 (implied Net BPS at the close = 56.76/1.0102 = $56.19, derived; consistent with Coinbase BTC ~$45,364 at 4pm ET). Overnight session value at 10:52pm ET: \"mNav\":1.0262. Live dashboard Dec 16 12:45pm ET: 'mNAV 1.02x'. Definition changed on July 23, 2026 (see definitions)."
+  },
+  {
+   "key": "holder_mix_common_individuals",
+   "seed": 40,
+   "verified_value": null,
+   "unit": "% of MSTR common",
+   "as_of": null,
+   "kind": "company-published",
+   "source_url": null,
+   "quote": null,
+   "status": "unverified",
+   "note": "No company figure found in EDGAR full-text search (retail/individual investors) or on strategy.com. Third-party only: Simply Wall St via Yahoo, 'Institutions own 46% ... retail investors control 48%' (not company data, not used). A CoinMarketCap post quotes Saylor: 'over 13,000 institutions and 814,000 retail accounts hold $MSTR directly' (Q1 2025, account count not a % - not verified at source)."
+  },
+  {
+   "key": "holder_mix_strc_individuals",
+   "seed": 71,
+   "verified_value": 71,
+   "unit": "% of STRC notional held by 'Retail'",
+   "as_of": "2026-07-01",
+   "kind": "company-published",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526330767/d115265dfwp.htm",
+   "quote": "STRC Ownership Analysis Notional Value Outstanding ($B) Avg Size per Account (1) Retail Institutional ... $7.4B 71% $3.9B 78% ... Note: Data from Broadridge as of July 1, 2026. (1) Notional value outstanding.",
+   "status": "match",
+   "note": "Q2 2026 earnings deck filed as FWP Aug 3, 2026 (slide 50, text flattened). Company label is 'Retail', not 'individuals'; $7.4bn retail of $10.5bn STRC notional at Jul 1, 2026. Earlier deck (FWP May 26, 2026): '~ 20% Institutional (1) ~ 80% Retail Ownership' with '(1) Estimate based on NOBO data as of 4/17/2026; can possibly include RIAs, family offices, trust accounts, smaller institutional vehicles'. STRC notional has since fallen to $6.68bn; no newer split found."
+  },
+  {
+   "key": "btc_floor",
+   "seed": 16152,
+   "verified_value": 16152,
+   "unit": "USD/BTC",
+   "as_of": "2026-12-16",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/credit/risk",
+   "quote": "Total Debt + Pref | $18,315 | $13,786 | 5.1 | 2.8x |  |  | $16,152",
+   "status": "match",
+   "note": "Company definition (/notes): 'BTC Floor — BTC price at which the BTC Rating = 1.0x'. $16,152 is the floor of the most junior instrument (STRD) and of total Debt+Pref. Arithmetic (derived): Cum Notional $13,786M = Debt+Pref $18,315M - USD Assets $4,529M; 13,786M / 853,500 BTC = $16,152. Equivalently, the BTC price at which Net Reserve (and so Net BPS) = 0. The company does NOT describe it as 'the price at which common is worth zero'; that is our gloss and ignores other liabilities (tax, leases) and liquidation-preference > notional. Independent of BTC price; holds for Dec 15 close if debt/pref/USD Assets unchanged."
+  },
+  {
+   "key": "net_btc_per_share_usd",
+   "seed": 55.09,
+   "verified_value": 55.0873,
+   "unit": "USD/share",
+   "as_of": "2026-12-15",
+   "kind": "company-published",
+   "source_url": "https://www.strategy.com/ (page source: server-rendered swrFallback for https://api.strategy.com/btc/mstrKpiData and /btc/bitcoinKpis)",
+   "quote": "\"netSatsPerShare\":122980.8314,\"netBtcPerShareUsd\":55.0873",
+   "status": "differs",
+   "note": "Number matches but timing differs from the seed: the API snapshot is timestamped 2026-12-16T03:52 UTC = 10:52pm ET Dec 15, at BTC \"ufPrice\":44793.44 - NOT the 4pm close. At the 4pm close the company's mNAV 1.0102 implies Net BPS ~$56.19 (derived). Check: \"netBtcReserve\":24444950040 / FDSO 443,749k = $55.09. Uses FULLY DILUTED shares (FDSO), not basic."
+  },
+  {
+   "key": "btc_usd_close_2026-12-15",
+   "seed": null,
+   "verified_value": {
+    "coinbase_4pm_ET": 45364.33,
+    "coinbase_utc_daily_close": 44237.8,
+    "strategy_snapshot_10_52pm_ET": 44793.44
+   },
+   "unit": "USD",
+   "as_of": "2026-12-15",
+   "kind": "company-published",
+   "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-15T19:00:00Z&end=2026-12-16T05:00:00Z",
+   "quote": "[1797364800,45251.47,45502.29,45410.77,45364.33,1435.18424731]",
+   "status": "match",
+   "note": "Company convention: Coinbase price at 4:00pm ET ('market price of bitcoin as reported on the Coinbase exchange'). Coinbase hourly candle 20:00-21:00 UTC Dec 15 [time,low,high,open,close,vol] closes at $45,364.33 at 21:00 UTC = 4:00pm ET (primary exchange data, derived pick). Coinbase UTC daily candle for Dec 15 closes $44,237.80. Strategy's own API snapshot (10:52pm ET): \"ufPrice\":44793.44. State which convention the page uses; recommend Coinbase 4pm ET ($45,364) to match MSTR's 4pm close."
+  }
+ ],
+ "timeline_holdings": [
+  {
+   "date": "2020-08-10",
+   "btc_held": 21454,
+   "source_url": "https://www.strategy.com/ledger",
+   "kind": "company-published",
+   "note": "First purchase; ledger row '| 1 | 8/10/2020 | 21,454 | $11,652 | $250 | 21,454 |' (links 8-K of Aug 11, 2020)"
+  },
+  {
+   "date": "2020-09-30",
+   "btc_held": 38250,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459020047995/mstr-10q_20200930.htm",
+   "kind": "filed",
+   "quote": "As of September 30, 2020, we held approximately 38,250 bitcoins"
+  },
+  {
+   "date": "2020-12-31",
+   "btc_held": 70469,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459021005783/mstr-10k_20201231.htm",
+   "kind": "filed",
+   "quote": "As of December 31, 2020, we held approximately 70,469 bitcoins"
+  },
+  {
+   "date": "2021-03-31",
+   "btc_held": 91326,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459021021949/mstr-10q_20210331.htm",
+   "kind": "filed",
+   "quote": "As of March 31, 2021 , we held approximately 91,326 bitcoins"
+  },
+  {
+   "date": "2021-06-30",
+   "btc_held": 105085,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459021039125/mstr-10q_20210630.htm",
+   "kind": "filed",
+   "quote": "As of June 30, 2021, we held approximately 105,085 bitcoins"
+  },
+  {
+   "date": "2021-09-30",
+   "btc_held": 114042,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459021052646/mstr-10q_20210930.htm",
+   "kind": "filed",
+   "quote": "As of September 30, 2021, we held approximately 114,042 bitcoins"
+  },
+  {
+   "date": "2021-12-31",
+   "btc_held": 124391,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459022005287/mstr-10k_20211231.htm",
+   "kind": "filed",
+   "quote": "As of December 31, 2021, we held approximately 124,391 bitcoins"
+  },
+  {
+   "date": "2022-03-31",
+   "btc_held": 129218,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459022017437/mstr-10q_20220331.htm",
+   "kind": "filed",
+   "quote": "As of March 31, 2022, we held an aggregate of approximately 129,218 bitcoins"
+  },
+  {
+   "date": "2022-06-30",
+   "btc_held": 129699,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459022027479/mstr-10q_20220630.htm",
+   "kind": "filed",
+   "quote": "As of June 30, 2022, we held an aggregate of approximately 129,699 bitcoins"
+  },
+  {
+   "date": "2022-09-30",
+   "btc_held": 130000,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459022036073/mstr-10q_20220930.htm",
+   "kind": "filed",
+   "quote": "As of September 30, 2022, we held an aggregate of approximately 130,000 bitcoins"
+  },
+  {
+   "date": "2022-12-31",
+   "btc_held": 132500,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000156459023002012/mstr-10k_20221231.htm",
+   "kind": "filed",
+   "quote": "As of December 31, 2022, we held an aggregate of approximately 132,500 bitcoins"
+  },
+  {
+   "date": "2023-03-31",
+   "btc_held": 140000,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017023016229/mstr-20230331.htm",
+   "kind": "filed",
+   "quote": "As of March 31, 2023, we held an aggregate of approximately 140,000 bitcoins"
+  },
+  {
+   "date": "2023-06-30",
+   "btc_held": 152333,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017023036448/mstr-20230630.htm",
+   "kind": "filed",
+   "quote": "As of June 30, 2023, we held an aggregate of approximately 152,333 bitcoins"
+  },
+  {
+   "date": "2023-09-30",
+   "btc_held": 158245,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017023057418/mstr-20230930.htm",
+   "kind": "filed",
+   "quote": "As of September 30, 2023, we held an aggregate of approximately 158,245 bitcoins"
+  },
+  {
+   "date": "2023-12-31",
+   "btc_held": 189150,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017024015847/mstr-20231231.htm",
+   "kind": "filed",
+   "quote": "As of December 31, 2023, we held an aggregate of approximately 189,150 bitcoins"
+  },
+  {
+   "date": "2024-03-31",
+   "btc_held": 214278,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017024051230/mstr-20240331.htm",
+   "kind": "filed",
+   "quote": "As of March 31, 2024, we held an aggregate of approximately 214,278 bitcoins"
+  },
+  {
+   "date": "2024-06-30",
+   "btc_held": 226331,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017024091778/mstr-20240630.htm",
+   "kind": "filed",
+   "quote": "As of June 30, 2024, we held an aggregate of approximately 226,331 bitcoins"
+  },
+  {
+   "date": "2024-09-30",
+   "btc_held": 252220,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017024119263/mstr-20240930.htm",
+   "kind": "filed",
+   "quote": "As of September 30, 2024, we held an aggregate of approximately 252,220 bitcoins"
+  },
+  {
+   "date": "2024-12-31",
+   "btc_held": 447470,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017025021814/mstr-20241231.htm",
+   "kind": "filed",
+   "quote": "As of December 31, 2024, we held an aggregate of approximately 447,470 bitcoins"
+  },
+  {
+   "date": "2025-03-31",
+   "btc_held": 528185,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017025063536/mstr-20250331.htm",
+   "kind": "filed",
+   "quote": "As of March 31, 2025, we held an aggregate of approximately 528,185 bitcoins"
+  },
+  {
+   "date": "2025-06-30",
+   "btc_held": 597325,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000095017025102209/mstr-20250630.htm",
+   "kind": "filed",
+   "quote": "As of June 30, 2025, we held an aggregate of approximately 597,325 bitcoins"
+  },
+  {
+   "date": "2025-09-30",
+   "btc_held": 640031,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312525262568/mstr-20250930.htm",
+   "kind": "filed",
+   "quote": "As of September 30, 2025, we held approximately 640,031 bitcoins"
+  },
+  {
+   "date": "2025-12-31",
+   "btc_held": 672500,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/mstr-20251231.htm",
+   "kind": "filed",
+   "quote": "As of December 31, 2025, we held approximately 672,500 bitcoins"
+  },
+  {
+   "date": "2026-03-31",
+   "btc_held": 762099,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000031/mstr-20260331.htm",
+   "kind": "filed",
+   "quote": "As of March 31, 2026, we held approximately 762,099 bitcoins"
+  },
+  {
+   "date": "2026-06-30",
+   "btc_held": 846000,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000044/mstr-20260630.htm",
+   "kind": "filed",
+   "quote": "As of June 30, 2026, we held approximately 846,000 bitcoins"
+  },
+  {
+   "date": "2026-08-09",
+   "btc_held": 840447,
+   "source_url": "https://www.strategy.com/ledger",
+   "kind": "company-published",
+   "note": "Low point after 2026 BTC sales; ledger row reported 8/10/2026: '(1,690) | $64,262 | ($109) | 840,447'"
+  },
+  {
+   "date": "2026-09-30",
+   "btc_held": 847666,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+   "kind": "filed",
+   "quote": "As of September 30, 2026 and December 31, 2025, we held approximately 847,666 and 672,500 bitcoins, respectively"
+  },
+  {
+   "date": "2026-12-13",
+   "btc_held": 853500,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+   "kind": "filed",
+   "quote": "As of December 13, 2026 ... Aggregate BTC Holdings ... 853,500"
+  }
+ ],
+ "timeline_premium": [
+  {
+   "date": "2024-11-20",
+   "mnav": 3.89,
+   "definition": "press; presumably old EV-based definition",
+   "source_url": "https://www.ccn.com/education/crypto/strategy-stock-mnav-premium-explained/",
+   "kind": "press",
+   "note": "Not company-published; not comparable to new definition"
+  },
+  {
+   "date": "2025-11-28",
+   "mnav": 1.2,
+   "definition": "Old (pre-Jul 23, 2026): Enterprise Value / Bitcoin NAV (EV = basic-share market cap + debt notional + pref notional - cash)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312525303157/d69948dex992.htm",
+   "kind": "company-published",
+   "quote": "Note: Market data as of November 28, 2025. ... 1.2x mNAV 11% Loan to Value"
+  },
+  {
+   "date": "2026-05-15",
+   "mnav": 1.27,
+   "definition": "Old (pre-Jul 23, 2026): Enterprise Value / Bitcoin NAV (EV = basic-share market cap + debt notional + pref notional - cash) (May 2026 wording: EV / BTC Reserve)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526237912/d101092dfwp.htm",
+   "kind": "company-published",
+   "quote": "$84B 1.27x mNAV ... Note: Market data as of May 15, 2026."
+  },
+  {
+   "date": "2026-07-27",
+   "mnav": 1.055,
+   "definition": "New (from Jul 23, 2026): MSTR price / Net BTC per share in USD (FDSO)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526330767/d115265dfwp.htm",
+   "kind": "derived",
+   "quote": "Equity Investor MSTR is trading at a 5.5% premium to Net BPS Note: Bitcoin Market Data as of July 27, 2026.",
+   "note": "1.055 derived from the stated 5.5% premium"
+  },
+  {
+   "date": "2026-08-10",
+   "mnav": 1.06,
+   "definition": "New (from Jul 23, 2026): MSTR price / Net BTC per share in USD (FDSO)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526352145/d169243dfwp.htm",
+   "kind": "company-published",
+   "quote": "mNAV 1.06x = MSTR price / Net BTC per share in USD"
+  },
+  {
+   "date": "2026-08-21",
+   "mnav": 1.01,
+   "definition": "New (from Jul 23, 2026): MSTR price / Net BTC per share in USD (FDSO)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526363557/d431748dfwp.htm",
+   "kind": "company-published",
+   "quote": "mNAV 1.01x = MSTR price / Net BTC per share in USD"
+  },
+  {
+   "date": "2026-12-15",
+   "mnav": 1.0102,
+   "definition": "New (from Jul 23, 2026): MSTR price / Net BTC per share in USD (FDSO)",
+   "source_url": "https://www.strategy.com/ (page source: server-rendered swrFallback for https://api.strategy.com/btc/mstrKpiData and /btc/bitcoinKpis)",
+   "kind": "company-published",
+   "quote": "\"mNav\":1.0102",
+   "note": "paired with MSTR 4pm close $56.76"
+  },
+  {
+   "date": "2026-12-16",
+   "mnav": 1.02,
+   "definition": "New (from Jul 23, 2026): MSTR price / Net BTC per share in USD (FDSO)",
+   "source_url": "https://www.strategy.com/",
+   "kind": "company-published",
+   "quote": "mNAV 1.02x",
+   "note": "intraday 12:45pm ET"
+  }
+ ],
+ "definitions": {
+  "mnav": "Current (strategy.com/notes): 'mNAV is a market-derived ratio, expressed as a multiple, equal to: the market price per share of the Company’s class A common stock, as reported on the Nasdaq Global Select Market, as of a specified date or time; divided by the Company’s Net Bitcoin Per Share (in USD) as of that date or time.' ... 'Prior to July 23, 2026, the Company’s use of the term mNAV referred to a different metric so references to the Company’s mNAV calculated prior to that date are not comparable to the Company’s mNAV calculated after that date.' OLD definition (Q2 2025 earnings release, EX-99.1, Jul 31, 2025, https://www.sec.gov/Archives/edgar/data/1050446/000095017025100916/mstr-ex99_1.htm): 'mNAV represents a multiple of Bitcoin NAV, calculated by dividing Enterprise Value (as defined below) by Bitcoin NAV' where 'Enterprise Value ... means the sum of the market capitalization of the all basic shares of common stock outstanding, the notional value of our outstanding indebtedness ..., the notional value of our outstanding perpetual preferred stock less our cash balance' and 'Bitcoin NAV ... means the market value of our bitcoin holdings calculated by multiplying the current market price of one bitcoin by the total number of bitcoins that we hold.' So the old mNAV WAS enterprise-value based; the new one is price / Net BPS (fully diluted).",
+  "floor": "strategy.com/notes: 'BTC Floor — BTC price at which the BTC Rating = 1.0x'. BTC Rating (for debt/preferred): 'the ratio of (i) the BTC Reserve to (ii) the sum of the notional values of the instruments being rated and all instruments that are senior to ... the liability being rated'. On /credit/risk the total-structure Cum Notional ($13,786M) equals Debt+Pref ($18,315M) less USD Assets ($4,529M) [derived], so Floor = (Debt + Pref notional - USD Assets) / BTC held = $13,786M / 853,500 = $16,152 [derived check]. This is also the BTC price at which Net Reserve = 0.",
+  "btc_per_share": "Net BPS ($) (strategy.com/notes): ratio between 'Net BTC ($)' and 'Fully Diluted Shares Outstanding', where Net BTC = bitcoin holdings reduced by 'the notional amount of the Company’s out-of-the-money convertible notes and other debt-like instruments; plus the notional amount of the Company’s outstanding perpetual preferred stock (excluding any in-the-money STRK shares); less the Company’s USD Assets', priced at Coinbase. FDSO = basic + options + RSU/PSU + only in-the-money converts/STRK (443,749k at Dec 13, 2026). Gross BPS ($) instead uses Assumed Diluted Shares Outstanding (469,360k) and gross holdings: API '\"btcPerShareUsd\":81.4539' at BTC $44,793. Dashboard 'Reserve ($M)' = BTC Reserve + USD Assets; 'Net Reserve' = Reserve - Debt - Pref."
+ },
+ "meta": {
+  "retrieved": "2026-12-16 ~17:45 UTC",
+  "notes": "strategy.com pages scraped live (maxAge 0); EDGAR via data.sec.gov and sec.gov Archives. Dashboard values in 'quote' are label/value text as rendered; API quotes are exact JSON fragments from the page's embedded swrFallback."
+ }
+}
